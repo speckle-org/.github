@@ -1,0 +1,38 @@
+---
+name: Question
+description: Ask about a decision, a boundary, or why something is the way it is.
+title: "question: "
+labels: ["question"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check [`speckle-docs`](https://github.com/speckle-org/speckle-docs)
+        first — it exists to answer "why is the seam here". If the answer
+        should have been there and was not, say so and this becomes a docs
+        issue.
+
+  - type: input
+    id: topic
+    attributes:
+      label: About what
+      description: The repository, boundary or decision.
+    validations:
+      required: true
+
+  - type: textarea
+    id: question
+    attributes:
+      label: The question
+      description: Include what you already read and what remained unclear.
+    validations:
+      required: true
+
+  - type: input
+    id: who
+    attributes:
+      label: Who would know
+      description: Optional. A GitHub handle.
+    validations:
+      required: false

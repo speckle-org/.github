@@ -1,0 +1,58 @@
+---
+name: Feature
+description: A capability that does not exist yet.
+title: "feat: "
+labels: ["enhancement"]
+type: "Feature"
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe the capability and the problem it solves. Leave the design
+        open unless you have a reason to close it — a request that arrives
+        pre-designed is hard to argue with and often solves the wrong problem.
+
+  - type: textarea
+    id: capability
+    attributes:
+      label: What should exist
+      description: The behaviour, from the outside. Not the implementation.
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What it unblocks
+      description: Who is stuck today, and what they do instead.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: contract
+    attributes:
+      label: Does this change an object shape?
+      description: If yes, `speckle-spec` changes first and this issue belongs there.
+      options:
+        - "No — behaviour only"
+        - "Yes — a contract has to move"
+        - "I do not know"
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What you considered instead
+      description: Including doing nothing. Say why that is not enough.
+    validations:
+      required: false
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Implementation notes
+      description: Optional. Sketches, prior art, a shape you have in mind.
+    validations:
+      required: false

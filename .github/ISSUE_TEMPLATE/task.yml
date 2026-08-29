@@ -1,0 +1,39 @@
+---
+name: Task
+description: A defined unit of work with a known end state.
+title: "chore: "
+type: "Task"
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A task has an end state someone else can check. If you cannot write
+        the acceptance criteria, it is not a task yet — it is a question or a
+        feature request.
+
+  - type: textarea
+    id: work
+    attributes:
+      label: What needs doing
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Done when
+      description: Checkable by someone who did not do the work.
+      placeholder: |
+        - [ ] `…` passes
+        - [ ] The README table lists the new port
+    validations:
+      required: true
+
+  - type: textarea
+    id: blockers
+    attributes:
+      label: Blocked by
+      description: Issues, pull requests or decisions this waits on.
+    validations:
+      required: false

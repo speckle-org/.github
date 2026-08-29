@@ -1,0 +1,21 @@
+---
+# Force a template. A blank issue is almost always filed in the wrong
+# repository with half the context missing.
+blank_issues_enabled: false
+
+contact_links:
+  - name: How the repositories fit together
+    url: https://github.com/speckle-org/speckle-docs
+    about: What owns what, what crosses which boundary, and why.
+
+  - name: The shape of an object
+    url: https://github.com/speckle-org/speckle-spec
+    about: Contracts are defined once, here. The schemas are normative.
+
+  - name: Where to ask
+    url: https://github.com/speckle-org/.github/blob/main/.github/SUPPORT.md
+    about: Not sure which repository owns the behaviour? Start here.
+
+  - name: Report a vulnerability
+    url: https://github.com/speckle-org/.github/blob/main/.github/SECURITY.md
+    about: By mail, never an issue.

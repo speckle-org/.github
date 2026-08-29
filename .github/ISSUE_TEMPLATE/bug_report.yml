@@ -1,0 +1,91 @@
+---
+name: Bug
+description: Something behaves differently from what the contract or the README says.
+title: "fix: "
+labels: ["bug"]
+type: "Bug"
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        File this on the repository that **owns the behaviour** — the one that
+        would have to change to fix it. That is often not the one where you
+        noticed it. If you cannot tell, file it where you saw it and say so.
+
+  - type: checkboxes
+    id: prior-art
+    attributes:
+      label: Prior art
+      options:
+        - label: I searched the open and closed issues on this repository.
+          required: true
+
+  - type: input
+    id: surface
+    attributes:
+      label: Where
+      description: The command, endpoint, package export or screen involved.
+      placeholder: "pnpm build · POST /v1/takes · TakeCard · speckle canon resolve"
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Enough that someone else can hit it without asking you anything.
+      placeholder: |
+        1. Check out `main` at abc1234
+        2. Run `…`
+        3. Observe `…`
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+      description: Cite the schema, the README line or the test that says so.
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened
+      description: Paste the output. A screenshot of a terminal is worse than the text.
+      render: shell
+    validations:
+      required: true
+
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often
+      options:
+        - Every time
+        - Intermittently
+        - Once, and I cannot reproduce it
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Commit, language runtime version, OS. Only what is relevant.
+      placeholder: |
+        Commit:  abc1234
+        Runtime: Node 22.14 / Python 3.12 / rustc 1.86
+        OS:      macOS 15.5
+    validations:
+      required: false
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Anything else
+      description: Logs, a failing test, a suspicion about the cause.
+    validations:
+      required: false

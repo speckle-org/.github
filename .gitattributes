@@ -1,0 +1,10 @@
+# Normalise line endings on the way in, check out native on the way out.
+* text=auto eol=lf
+
+# Markdown gets a Markdown-aware diff (function context = the heading).
+*.md text diff=markdown
+
+# Do not let generated or vendored files inflate the language stats or the
+# diff view on GitHub.
+*.min.css linguist-vendored
+*.min.js  linguist-vendored
